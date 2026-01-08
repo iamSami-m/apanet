@@ -1,0 +1,37 @@
+.contactus{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.contactus .card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    color: black;
+    margin: 10px;
+}
+.contactus .card .icon{
+    font-size: 50px;
+}
+.contactus .card .cardtitle{
+    padding-bottom: 5px;
+}
+.contactus .card .cardinfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+@media screen and (max-width:900px ) {
+    .contactus{
+        grid-template-columns: repeat(2,1fr );
+    }
+    
+    
+}
+@media screen and (max-width:600px) {
+    .contactus{
+        
+        grid-template-columns: 1fr;
+    }
+}
